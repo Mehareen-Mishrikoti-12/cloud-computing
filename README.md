@@ -1,4 +1,4 @@
-<h1><bold># cloud-computing</bold></h1>
+<h1><bold># Cloud-Computing</bold></h1>
 cloud computing is an on demand delivery on IT resource like servers, storage, databases, networking, and software—over the internet with pay-as-you-go pricing.
 Instead of owning and maintaining your own computing infrastructure, you can access these services from a cloud provider like Amazon Web Services (AWS), Microsoft Azure, or Google Cloud Platform (GCP).
 <h3><strong>Service Models</strong></h3>
